@@ -8,6 +8,7 @@
 | [0066-plus-one](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0066-plus-one) |
 | [0120-triangle](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0120-triangle) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0121-best-time-to-buy-and-sell-stock) |
+| [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0198-house-robber](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0198-house-robber) |
 | [0213-house-robber-ii](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0213-house-robber-ii) |
 | [0268-missing-number](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0268-missing-number) |
@@ -76,6 +77,7 @@
 | [0070-climbing-stairs](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0070-climbing-stairs) |
 | [0120-triangle](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0120-triangle) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0121-best-time-to-buy-and-sell-stock) |
+| [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0198-house-robber](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0198-house-robber) |
 | [0213-house-robber-ii](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0213-house-robber-ii) |
 | [0931-minimum-falling-path-sum](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0931-minimum-falling-path-sum) |
@@ -196,4 +198,8 @@
 |  |
 | ------- |
 | [0062-unique-paths](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0062-unique-paths) |
+## Greedy
+|  |
+| ------- |
+| [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 <!---LeetCode Topics End-->
