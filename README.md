@@ -15,6 +15,7 @@
 | [0213-house-robber-ii](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0213-house-robber-ii) |
 | [0268-missing-number](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0268-missing-number) |
 | [0309-best-time-to-buy-and-sell-stock-with-cooldown](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0309-best-time-to-buy-and-sell-stock-with-cooldown) |
+| [0322-coin-change](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0322-coin-change) |
 | [0349-intersection-of-two-arrays](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0349-intersection-of-two-arrays) |
 | [0416-partition-equal-subset-sum](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0416-partition-equal-subset-sum) |
 | [0714-best-time-to-buy-and-sell-stock-with-transaction-fee](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0714-best-time-to-buy-and-sell-stock-with-transaction-fee) |
@@ -45,6 +46,7 @@
 ## Breadth-First Search
 |  |
 | ------- |
+| [0322-coin-change](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0322-coin-change) |
 | [0743-network-delay-time](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0743-network-delay-time) |
 | [0785-is-graph-bipartite](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0785-is-graph-bipartite) |
 | [0827-making-a-large-island](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0827-making-a-large-island) |
@@ -89,6 +91,7 @@
 | [0198-house-robber](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0198-house-robber) |
 | [0213-house-robber-ii](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0213-house-robber-ii) |
 | [0309-best-time-to-buy-and-sell-stock-with-cooldown](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0309-best-time-to-buy-and-sell-stock-with-cooldown) |
+| [0322-coin-change](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0322-coin-change) |
 | [0416-partition-equal-subset-sum](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0416-partition-equal-subset-sum) |
 | [0714-best-time-to-buy-and-sell-stock-with-transaction-fee](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0714-best-time-to-buy-and-sell-stock-with-transaction-fee) |
 | [0931-minimum-falling-path-sum](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0931-minimum-falling-path-sum) |
@@ -218,6 +221,7 @@
 ## Knapsack Problem
 |  |
 | ------- |
+| [0322-coin-change](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0322-coin-change) |
 | [0416-partition-equal-subset-sum](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0416-partition-equal-subset-sum) |
 | [1049-last-stone-weight-ii](https://github.com/irfankhan-nitr/leetcode.org/tree/master/1049-last-stone-weight-ii) |
 ## 0-1 Knapsack
@@ -225,4 +229,8 @@
 | ------- |
 | [0416-partition-equal-subset-sum](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0416-partition-equal-subset-sum) |
 | [1049-last-stone-weight-ii](https://github.com/irfankhan-nitr/leetcode.org/tree/master/1049-last-stone-weight-ii) |
+## Complete Knapsack
+|  |
+| ------- |
+| [0322-coin-change](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0322-coin-change) |
 <!---LeetCode Topics End-->
