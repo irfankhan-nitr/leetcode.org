@@ -103,6 +103,7 @@
 | [0368-largest-divisible-subset](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0368-largest-divisible-subset) |
 | [0416-partition-equal-subset-sum](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0416-partition-equal-subset-sum) |
 | [0494-target-sum](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0494-target-sum) |
+| [0516-longest-palindromic-subsequence](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0516-longest-palindromic-subsequence) |
 | [0518-coin-change-ii](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0518-coin-change-ii) |
 | [0673-number-of-longest-increasing-subsequence](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0673-number-of-longest-increasing-subsequence) |
 | [0714-best-time-to-buy-and-sell-stock-with-transaction-fee](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0714-best-time-to-buy-and-sell-stock-with-transaction-fee) |
@@ -175,6 +176,7 @@
 | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0171-excel-sheet-column-number](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0171-excel-sheet-column-number) |
+| [0516-longest-palindromic-subsequence](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0516-longest-palindromic-subsequence) |
 | [1048-longest-string-chain](https://github.com/irfankhan-nitr/leetcode.org/tree/master/1048-longest-string-chain) |
 | [1143-longest-common-subsequence](https://github.com/irfankhan-nitr/leetcode.org/tree/master/1143-longest-common-subsequence) |
 ## String Matching
