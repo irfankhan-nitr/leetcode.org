@@ -90,6 +90,7 @@
 | [0062-unique-paths](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0062-unique-paths) |
 | [0063-unique-paths-ii](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0063-unique-paths-ii) |
 | [0070-climbing-stairs](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0070-climbing-stairs) |
+| [0072-edit-distance](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0072-edit-distance) |
 | [0115-distinct-subsequences](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0115-distinct-subsequences) |
 | [0120-triangle](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0120-triangle) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0121-best-time-to-buy-and-sell-stock) |
@@ -179,6 +180,7 @@
 |  |
 | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+| [0072-edit-distance](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0072-edit-distance) |
 | [0115-distinct-subsequences](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0115-distinct-subsequences) |
 | [0171-excel-sheet-column-number](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0171-excel-sheet-column-number) |
 | [0516-longest-palindromic-subsequence](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0516-longest-palindromic-subsequence) |
