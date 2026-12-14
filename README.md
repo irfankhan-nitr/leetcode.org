@@ -122,6 +122,7 @@
 | [1312-minimum-insertion-steps-to-make-a-string-palindrome](https://github.com/irfankhan-nitr/leetcode.org/tree/master/1312-minimum-insertion-steps-to-make-a-string-palindrome) |
 | [1334-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance](https://github.com/irfankhan-nitr/leetcode.org/tree/master/1334-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance) |
 | [1976-number-of-ways-to-arrive-at-destination](https://github.com/irfankhan-nitr/leetcode.org/tree/master/1976-number-of-ways-to-arrive-at-destination) |
+| [2484-count-palindromic-subsequences](https://github.com/irfankhan-nitr/leetcode.org/tree/master/2484-count-palindromic-subsequences) |
 ## Topological Sort
 |  |
 | ------- |
@@ -195,6 +196,7 @@
 | [1092-shortest-common-supersequence](https://github.com/irfankhan-nitr/leetcode.org/tree/master/1092-shortest-common-supersequence) |
 | [1143-longest-common-subsequence](https://github.com/irfankhan-nitr/leetcode.org/tree/master/1143-longest-common-subsequence) |
 | [1312-minimum-insertion-steps-to-make-a-string-palindrome](https://github.com/irfankhan-nitr/leetcode.org/tree/master/1312-minimum-insertion-steps-to-make-a-string-palindrome) |
+| [2484-count-palindromic-subsequences](https://github.com/irfankhan-nitr/leetcode.org/tree/master/2484-count-palindromic-subsequences) |
 ## String Matching
 |  |
 | ------- |
