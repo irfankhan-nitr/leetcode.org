@@ -31,6 +31,7 @@
 | [1048-longest-string-chain](https://github.com/irfankhan-nitr/leetcode.org/tree/master/1048-longest-string-chain) |
 | [1049-last-stone-weight-ii](https://github.com/irfankhan-nitr/leetcode.org/tree/master/1049-last-stone-weight-ii) |
 | [1277-count-square-submatrices-with-all-ones](https://github.com/irfankhan-nitr/leetcode.org/tree/master/1277-count-square-submatrices-with-all-ones) |
+| [1547-minimum-cost-to-cut-a-stick](https://github.com/irfankhan-nitr/leetcode.org/tree/master/1547-minimum-cost-to-cut-a-stick) |
 ## Math
 |  |
 | ------- |
@@ -124,6 +125,7 @@
 | [1277-count-square-submatrices-with-all-ones](https://github.com/irfankhan-nitr/leetcode.org/tree/master/1277-count-square-submatrices-with-all-ones) |
 | [1312-minimum-insertion-steps-to-make-a-string-palindrome](https://github.com/irfankhan-nitr/leetcode.org/tree/master/1312-minimum-insertion-steps-to-make-a-string-palindrome) |
 | [1334-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance](https://github.com/irfankhan-nitr/leetcode.org/tree/master/1334-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance) |
+| [1547-minimum-cost-to-cut-a-stick](https://github.com/irfankhan-nitr/leetcode.org/tree/master/1547-minimum-cost-to-cut-a-stick) |
 | [1976-number-of-ways-to-arrive-at-destination](https://github.com/irfankhan-nitr/leetcode.org/tree/master/1976-number-of-ways-to-arrive-at-destination) |
 | [2484-count-palindromic-subsequences](https://github.com/irfankhan-nitr/leetcode.org/tree/master/2484-count-palindromic-subsequences) |
 ## Topological Sort
@@ -246,6 +248,7 @@
 | [0349-intersection-of-two-arrays](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0349-intersection-of-two-arrays) |
 | [0368-largest-divisible-subset](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0368-largest-divisible-subset) |
 | [1048-longest-string-chain](https://github.com/irfankhan-nitr/leetcode.org/tree/master/1048-longest-string-chain) |
+| [1547-minimum-cost-to-cut-a-stick](https://github.com/irfankhan-nitr/leetcode.org/tree/master/1547-minimum-cost-to-cut-a-stick) |
 ## Recursion
 |  |
 | ------- |
