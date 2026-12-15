@@ -200,6 +200,7 @@
 | [0583-delete-operation-for-two-strings](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0583-delete-operation-for-two-strings) |
 | [1048-longest-string-chain](https://github.com/irfankhan-nitr/leetcode.org/tree/master/1048-longest-string-chain) |
 | [1092-shortest-common-supersequence](https://github.com/irfankhan-nitr/leetcode.org/tree/master/1092-shortest-common-supersequence) |
+| [1106-parsing-a-boolean-expression](https://github.com/irfankhan-nitr/leetcode.org/tree/master/1106-parsing-a-boolean-expression) |
 | [1143-longest-common-subsequence](https://github.com/irfankhan-nitr/leetcode.org/tree/master/1143-longest-common-subsequence) |
 | [1312-minimum-insertion-steps-to-make-a-string-palindrome](https://github.com/irfankhan-nitr/leetcode.org/tree/master/1312-minimum-insertion-steps-to-make-a-string-palindrome) |
 | [2484-count-palindromic-subsequences](https://github.com/irfankhan-nitr/leetcode.org/tree/master/2484-count-palindromic-subsequences) |
@@ -254,6 +255,7 @@
 | ------- |
 | [0044-wildcard-matching](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0044-wildcard-matching) |
 | [0326-power-of-three](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0326-power-of-three) |
+| [1106-parsing-a-boolean-expression](https://github.com/irfankhan-nitr/leetcode.org/tree/master/1106-parsing-a-boolean-expression) |
 ## Memoization
 |  |
 | ------- |
@@ -319,4 +321,8 @@
 |  |
 | ------- |
 | [0139-word-break](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0139-word-break) |
+## Stack
+|  |
+| ------- |
+| [1106-parsing-a-boolean-expression](https://github.com/irfankhan-nitr/leetcode.org/tree/master/1106-parsing-a-boolean-expression) |
 <!---LeetCode Topics End-->
