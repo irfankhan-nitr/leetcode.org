@@ -27,6 +27,7 @@
 | [0714-best-time-to-buy-and-sell-stock-with-transaction-fee](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0714-best-time-to-buy-and-sell-stock-with-transaction-fee) |
 | [0827-making-a-large-island](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0827-making-a-large-island) |
 | [0931-minimum-falling-path-sum](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0931-minimum-falling-path-sum) |
+| [1043-partition-array-for-maximum-sum](https://github.com/irfankhan-nitr/leetcode.org/tree/master/1043-partition-array-for-maximum-sum) |
 | [1048-longest-string-chain](https://github.com/irfankhan-nitr/leetcode.org/tree/master/1048-longest-string-chain) |
 | [1049-last-stone-weight-ii](https://github.com/irfankhan-nitr/leetcode.org/tree/master/1049-last-stone-weight-ii) |
 | [1277-count-square-submatrices-with-all-ones](https://github.com/irfankhan-nitr/leetcode.org/tree/master/1277-count-square-submatrices-with-all-ones) |
@@ -115,6 +116,7 @@
 | [0673-number-of-longest-increasing-subsequence](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0673-number-of-longest-increasing-subsequence) |
 | [0714-best-time-to-buy-and-sell-stock-with-transaction-fee](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0714-best-time-to-buy-and-sell-stock-with-transaction-fee) |
 | [0931-minimum-falling-path-sum](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0931-minimum-falling-path-sum) |
+| [1043-partition-array-for-maximum-sum](https://github.com/irfankhan-nitr/leetcode.org/tree/master/1043-partition-array-for-maximum-sum) |
 | [1048-longest-string-chain](https://github.com/irfankhan-nitr/leetcode.org/tree/master/1048-longest-string-chain) |
 | [1049-last-stone-weight-ii](https://github.com/irfankhan-nitr/leetcode.org/tree/master/1049-last-stone-weight-ii) |
 | [1092-shortest-common-supersequence](https://github.com/irfankhan-nitr/leetcode.org/tree/master/1092-shortest-common-supersequence) |
