@@ -33,6 +33,7 @@
 | [1049-last-stone-weight-ii](https://github.com/irfankhan-nitr/leetcode.org/tree/master/1049-last-stone-weight-ii) |
 | [1277-count-square-submatrices-with-all-ones](https://github.com/irfankhan-nitr/leetcode.org/tree/master/1277-count-square-submatrices-with-all-ones) |
 | [1547-minimum-cost-to-cut-a-stick](https://github.com/irfankhan-nitr/leetcode.org/tree/master/1547-minimum-cost-to-cut-a-stick) |
+| [1707-maximum-xor-with-an-element-from-array](https://github.com/irfankhan-nitr/leetcode.org/tree/master/1707-maximum-xor-with-an-element-from-array) |
 ## Math
 |  |
 | ------- |
@@ -245,6 +246,7 @@
 | ------- |
 | [0268-missing-number](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0268-missing-number) |
 | [0421-maximum-xor-of-two-numbers-in-an-array](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0421-maximum-xor-of-two-numbers-in-an-array) |
+| [1707-maximum-xor-with-an-element-from-array](https://github.com/irfankhan-nitr/leetcode.org/tree/master/1707-maximum-xor-with-an-element-from-array) |
 ## Sorting
 |  |
 | ------- |
@@ -321,6 +323,7 @@
 | ------- |
 | [0139-word-break](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0139-word-break) |
 | [0421-maximum-xor-of-two-numbers-in-an-array](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0421-maximum-xor-of-two-numbers-in-an-array) |
+| [1707-maximum-xor-with-an-element-from-array](https://github.com/irfankhan-nitr/leetcode.org/tree/master/1707-maximum-xor-with-an-element-from-array) |
 ## Brute-Force Search
 |  |
 | ------- |
