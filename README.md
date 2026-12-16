@@ -21,6 +21,7 @@
 | [0349-intersection-of-two-arrays](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0349-intersection-of-two-arrays) |
 | [0368-largest-divisible-subset](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0368-largest-divisible-subset) |
 | [0416-partition-equal-subset-sum](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0416-partition-equal-subset-sum) |
+| [0421-maximum-xor-of-two-numbers-in-an-array](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0421-maximum-xor-of-two-numbers-in-an-array) |
 | [0494-target-sum](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0494-target-sum) |
 | [0518-coin-change-ii](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0518-coin-change-ii) |
 | [0673-number-of-longest-increasing-subsequence](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0673-number-of-longest-increasing-subsequence) |
@@ -169,6 +170,7 @@
 | [0139-word-break](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0139-word-break) |
 | [0268-missing-number](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0349-intersection-of-two-arrays) |
+| [0421-maximum-xor-of-two-numbers-in-an-array](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0421-maximum-xor-of-two-numbers-in-an-array) |
 | [0947-most-stones-removed-with-same-row-or-column](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0947-most-stones-removed-with-same-row-or-column) |
 | [1048-longest-string-chain](https://github.com/irfankhan-nitr/leetcode.org/tree/master/1048-longest-string-chain) |
 ## Biconnected Component
@@ -242,6 +244,7 @@
 |  |
 | ------- |
 | [0268-missing-number](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0268-missing-number) |
+| [0421-maximum-xor-of-two-numbers-in-an-array](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0421-maximum-xor-of-two-numbers-in-an-array) |
 ## Sorting
 |  |
 | ------- |
@@ -317,6 +320,7 @@
 |  |
 | ------- |
 | [0139-word-break](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0139-word-break) |
+| [0421-maximum-xor-of-two-numbers-in-an-array](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0421-maximum-xor-of-two-numbers-in-an-array) |
 ## Brute-Force Search
 |  |
 | ------- |
