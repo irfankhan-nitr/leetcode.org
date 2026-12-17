@@ -6,6 +6,7 @@
 | ------- |
 | [0063-unique-paths-ii](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0063-unique-paths-ii) |
 | [0066-plus-one](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0066-plus-one) |
+| [0119-pascals-triangle-ii](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0119-pascals-triangle-ii) |
 | [0120-triangle](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0120-triangle) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
@@ -99,6 +100,7 @@
 | [0070-climbing-stairs](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0070-climbing-stairs) |
 | [0072-edit-distance](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0072-edit-distance) |
 | [0115-distinct-subsequences](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0115-distinct-subsequences) |
+| [0119-pascals-triangle-ii](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0119-pascals-triangle-ii) |
 | [0120-triangle](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0120-triangle) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
