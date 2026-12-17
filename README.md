@@ -9,6 +9,7 @@
 | [0063-unique-paths-ii](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0063-unique-paths-ii) |
 | [0066-plus-one](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0066-plus-one) |
 | [0073-set-matrix-zeroes](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0073-set-matrix-zeroes) |
+| [0075-sort-colors](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0075-sort-colors) |
 | [0119-pascals-triangle-ii](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0119-pascals-triangle-ii) |
 | [0120-triangle](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0120-triangle) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0121-best-time-to-buy-and-sell-stock) |
@@ -197,6 +198,7 @@
 | ------- |
 | [0015-3sum](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0015-3sum) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+| [0075-sort-colors](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0075-sort-colors) |
 | [0349-intersection-of-two-arrays](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0349-intersection-of-two-arrays) |
 | [0876-middle-of-the-linked-list](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0876-middle-of-the-linked-list) |
 | [1048-longest-string-chain](https://github.com/irfankhan-nitr/leetcode.org/tree/master/1048-longest-string-chain) |
@@ -263,6 +265,7 @@
 |  |
 | ------- |
 | [0015-3sum](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0015-3sum) |
+| [0075-sort-colors](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0075-sort-colors) |
 | [0268-missing-number](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0349-intersection-of-two-arrays) |
 | [0368-largest-divisible-subset](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0368-largest-divisible-subset) |
@@ -349,4 +352,12 @@
 |  |
 | ------- |
 | [2149-rearrange-array-elements-by-sign](https://github.com/irfankhan-nitr/leetcode.org/tree/master/2149-rearrange-array-elements-by-sign) |
+## Quicksort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0075-sort-colors) |
+## Bubble Sort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0075-sort-colors) |
 <!---LeetCode Topics End-->
