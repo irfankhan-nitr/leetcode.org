@@ -6,6 +6,7 @@
 | ------- |
 | [0015-3sum](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0015-3sum) |
 | [0048-rotate-image](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0048-rotate-image) |
+| [0053-maximum-subarray](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0053-maximum-subarray) |
 | [0063-unique-paths-ii](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0063-unique-paths-ii) |
 | [0066-plus-one](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0066-plus-one) |
 | [0073-set-matrix-zeroes](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0073-set-matrix-zeroes) |
@@ -100,6 +101,7 @@
 |  |
 | ------- |
 | [0044-wildcard-matching](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0044-wildcard-matching) |
+| [0053-maximum-subarray](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0053-maximum-subarray) |
 | [0062-unique-paths](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0062-unique-paths) |
 | [0063-unique-paths-ii](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0063-unique-paths-ii) |
 | [0070-climbing-stairs](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0070-climbing-stairs) |
@@ -360,4 +362,8 @@
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0075-sort-colors) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0053-maximum-subarray](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0053-maximum-subarray) |
 <!---LeetCode Topics End-->
