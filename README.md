@@ -7,6 +7,7 @@
 | [0048-rotate-image](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0048-rotate-image) |
 | [0063-unique-paths-ii](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0063-unique-paths-ii) |
 | [0066-plus-one](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0066-plus-one) |
+| [0073-set-matrix-zeroes](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0073-set-matrix-zeroes) |
 | [0119-pascals-triangle-ii](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0119-pascals-triangle-ii) |
 | [0120-triangle](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0120-triangle) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0121-best-time-to-buy-and-sell-stock) |
@@ -168,12 +169,14 @@
 | ------- |
 | [0048-rotate-image](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0048-rotate-image) |
 | [0063-unique-paths-ii](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0063-unique-paths-ii) |
+| [0073-set-matrix-zeroes](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0073-set-matrix-zeroes) |
 | [0827-making-a-large-island](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0827-making-a-large-island) |
 | [0931-minimum-falling-path-sum](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0931-minimum-falling-path-sum) |
 | [1277-count-square-submatrices-with-all-ones](https://github.com/irfankhan-nitr/leetcode.org/tree/master/1277-count-square-submatrices-with-all-ones) |
 ## Hash Table
 |  |
 | ------- |
+| [0073-set-matrix-zeroes](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0073-set-matrix-zeroes) |
 | [0139-word-break](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0139-word-break) |
 | [0268-missing-number](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0349-intersection-of-two-arrays) |
