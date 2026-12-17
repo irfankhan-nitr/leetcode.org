@@ -5,6 +5,7 @@
 |  |
 | ------- |
 | [0015-3sum](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0015-3sum) |
+| [0031-next-permutation](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0031-next-permutation) |
 | [0048-rotate-image](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0048-rotate-image) |
 | [0053-maximum-subarray](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0053-maximum-subarray) |
 | [0063-unique-paths-ii](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0063-unique-paths-ii) |
@@ -200,6 +201,7 @@
 | ------- |
 | [0015-3sum](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0015-3sum) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+| [0031-next-permutation](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0031-next-permutation) |
 | [0075-sort-colors](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0075-sort-colors) |
 | [0349-intersection-of-two-arrays](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0349-intersection-of-two-arrays) |
 | [0876-middle-of-the-linked-list](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0876-middle-of-the-linked-list) |
