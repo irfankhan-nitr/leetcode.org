@@ -4,6 +4,7 @@
 ## Array
 |  |
 | ------- |
+| [0048-rotate-image](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0048-rotate-image) |
 | [0063-unique-paths-ii](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0063-unique-paths-ii) |
 | [0066-plus-one](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0066-plus-one) |
 | [0119-pascals-triangle-ii](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0119-pascals-triangle-ii) |
@@ -39,6 +40,7 @@
 ## Math
 |  |
 | ------- |
+| [0048-rotate-image](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0048-rotate-image) |
 | [0062-unique-paths](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0062-unique-paths) |
 | [0066-plus-one](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0066-plus-one) |
 | [0070-climbing-stairs](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0070-climbing-stairs) |
@@ -164,6 +166,7 @@
 ## Matrix
 |  |
 | ------- |
+| [0048-rotate-image](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0048-rotate-image) |
 | [0063-unique-paths-ii](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0063-unique-paths-ii) |
 | [0827-making-a-large-island](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0827-making-a-large-island) |
 | [0931-minimum-falling-path-sum](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0931-minimum-falling-path-sum) |
