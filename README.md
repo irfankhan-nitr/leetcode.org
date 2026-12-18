@@ -197,6 +197,7 @@
 | [0930-binary-subarrays-with-sum](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0930-binary-subarrays-with-sum) |
 | [0947-most-stones-removed-with-same-row-or-column](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0947-most-stones-removed-with-same-row-or-column) |
 | [1048-longest-string-chain](https://github.com/irfankhan-nitr/leetcode.org/tree/master/1048-longest-string-chain) |
+| [1358-number-of-substrings-containing-all-three-characters](https://github.com/irfankhan-nitr/leetcode.org/tree/master/1358-number-of-substrings-containing-all-three-characters) |
 ## Biconnected Component
 |  |
 | ------- |
@@ -235,6 +236,7 @@
 | [1106-parsing-a-boolean-expression](https://github.com/irfankhan-nitr/leetcode.org/tree/master/1106-parsing-a-boolean-expression) |
 | [1143-longest-common-subsequence](https://github.com/irfankhan-nitr/leetcode.org/tree/master/1143-longest-common-subsequence) |
 | [1312-minimum-insertion-steps-to-make-a-string-palindrome](https://github.com/irfankhan-nitr/leetcode.org/tree/master/1312-minimum-insertion-steps-to-make-a-string-palindrome) |
+| [1358-number-of-substrings-containing-all-three-characters](https://github.com/irfankhan-nitr/leetcode.org/tree/master/1358-number-of-substrings-containing-all-three-characters) |
 | [2484-count-palindromic-subsequences](https://github.com/irfankhan-nitr/leetcode.org/tree/master/2484-count-palindromic-subsequences) |
 ## String Matching
 |  |
@@ -386,6 +388,7 @@
 | [0003-longest-substring-without-repeating-characters](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0904-fruit-into-baskets](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0904-fruit-into-baskets) |
 | [0930-binary-subarrays-with-sum](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0930-binary-subarrays-with-sum) |
+| [1358-number-of-substrings-containing-all-three-characters](https://github.com/irfankhan-nitr/leetcode.org/tree/master/1358-number-of-substrings-containing-all-three-characters) |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/irfankhan-nitr/leetcode.org/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
 ## Prefix Sum
 |  |
