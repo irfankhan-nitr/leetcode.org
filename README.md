@@ -42,6 +42,7 @@
 | [1043-partition-array-for-maximum-sum](https://github.com/irfankhan-nitr/leetcode.org/tree/master/1043-partition-array-for-maximum-sum) |
 | [1048-longest-string-chain](https://github.com/irfankhan-nitr/leetcode.org/tree/master/1048-longest-string-chain) |
 | [1049-last-stone-weight-ii](https://github.com/irfankhan-nitr/leetcode.org/tree/master/1049-last-stone-weight-ii) |
+| [1248-count-number-of-nice-subarrays](https://github.com/irfankhan-nitr/leetcode.org/tree/master/1248-count-number-of-nice-subarrays) |
 | [1277-count-square-submatrices-with-all-ones](https://github.com/irfankhan-nitr/leetcode.org/tree/master/1277-count-square-submatrices-with-all-ones) |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/irfankhan-nitr/leetcode.org/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
 | [1547-minimum-cost-to-cut-a-stick](https://github.com/irfankhan-nitr/leetcode.org/tree/master/1547-minimum-cost-to-cut-a-stick) |
@@ -59,6 +60,7 @@
 | [0268-missing-number](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0268-missing-number) |
 | [0326-power-of-three](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0326-power-of-three) |
 | [0368-largest-divisible-subset](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0368-largest-divisible-subset) |
+| [1248-count-number-of-nice-subarrays](https://github.com/irfankhan-nitr/leetcode.org/tree/master/1248-count-number-of-nice-subarrays) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -197,6 +199,7 @@
 | [0930-binary-subarrays-with-sum](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0930-binary-subarrays-with-sum) |
 | [0947-most-stones-removed-with-same-row-or-column](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0947-most-stones-removed-with-same-row-or-column) |
 | [1048-longest-string-chain](https://github.com/irfankhan-nitr/leetcode.org/tree/master/1048-longest-string-chain) |
+| [1248-count-number-of-nice-subarrays](https://github.com/irfankhan-nitr/leetcode.org/tree/master/1248-count-number-of-nice-subarrays) |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/irfankhan-nitr/leetcode.org/tree/master/1358-number-of-substrings-containing-all-three-characters) |
 ## Biconnected Component
 |  |
@@ -388,11 +391,13 @@
 | [0003-longest-substring-without-repeating-characters](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0904-fruit-into-baskets](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0904-fruit-into-baskets) |
 | [0930-binary-subarrays-with-sum](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0930-binary-subarrays-with-sum) |
+| [1248-count-number-of-nice-subarrays](https://github.com/irfankhan-nitr/leetcode.org/tree/master/1248-count-number-of-nice-subarrays) |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/irfankhan-nitr/leetcode.org/tree/master/1358-number-of-substrings-containing-all-three-characters) |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/irfankhan-nitr/leetcode.org/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
 ## Prefix Sum
 |  |
 | ------- |
 | [0930-binary-subarrays-with-sum](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0930-binary-subarrays-with-sum) |
+| [1248-count-number-of-nice-subarrays](https://github.com/irfankhan-nitr/leetcode.org/tree/master/1248-count-number-of-nice-subarrays) |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/irfankhan-nitr/leetcode.org/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
 <!---LeetCode Topics End-->
