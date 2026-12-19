@@ -236,6 +236,7 @@
 | [0424-longest-repeating-character-replacement](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0424-longest-repeating-character-replacement) |
 | [0516-longest-palindromic-subsequence](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0516-longest-palindromic-subsequence) |
 | [0583-delete-operation-for-two-strings](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0583-delete-operation-for-two-strings) |
+| [1021-remove-outermost-parentheses](https://github.com/irfankhan-nitr/leetcode.org/tree/master/1021-remove-outermost-parentheses) |
 | [1048-longest-string-chain](https://github.com/irfankhan-nitr/leetcode.org/tree/master/1048-longest-string-chain) |
 | [1092-shortest-common-supersequence](https://github.com/irfankhan-nitr/leetcode.org/tree/master/1092-shortest-common-supersequence) |
 | [1106-parsing-a-boolean-expression](https://github.com/irfankhan-nitr/leetcode.org/tree/master/1106-parsing-a-boolean-expression) |
@@ -370,6 +371,7 @@
 ## Stack
 |  |
 | ------- |
+| [1021-remove-outermost-parentheses](https://github.com/irfankhan-nitr/leetcode.org/tree/master/1021-remove-outermost-parentheses) |
 | [1106-parsing-a-boolean-expression](https://github.com/irfankhan-nitr/leetcode.org/tree/master/1106-parsing-a-boolean-expression) |
 ## Simulation
 |  |
@@ -403,4 +405,8 @@
 | [0930-binary-subarrays-with-sum](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0930-binary-subarrays-with-sum) |
 | [1248-count-number-of-nice-subarrays](https://github.com/irfankhan-nitr/leetcode.org/tree/master/1248-count-number-of-nice-subarrays) |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/irfankhan-nitr/leetcode.org/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
+## Bracket Sequences
+|  |
+| ------- |
+| [1021-remove-outermost-parentheses](https://github.com/irfankhan-nitr/leetcode.org/tree/master/1021-remove-outermost-parentheses) |
 <!---LeetCode Topics End-->
