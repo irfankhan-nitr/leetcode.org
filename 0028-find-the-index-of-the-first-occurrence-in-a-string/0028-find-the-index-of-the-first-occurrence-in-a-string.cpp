@@ -1,12 +1,12 @@
 class Solution {
 public:
     int strStr(string haystack, string needle) {
-        for(int i=0;i<haystack.size();i++){
+        int n=needle.size();
+        int m=haystack.size();
+        for(int i=0;i<m;i++){
             if(haystack[i]==needle[0]){
-                int j=i;
-                while( j<haystack.size() and j-i< needle.size() and haystack[j]==needle[j-i]) j++;
-               if(j-i==needle.size())return i;
+                if( i+n-1<m and haystack.substr(i,n)==needle)return i;
             }
         }
-    return -1;}
+   return -1; }
 };
