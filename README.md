@@ -39,6 +39,7 @@
 | [0673-number-of-longest-increasing-subsequence](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0673-number-of-longest-increasing-subsequence) |
 | [0714-best-time-to-buy-and-sell-stock-with-transaction-fee](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0714-best-time-to-buy-and-sell-stock-with-transaction-fee) |
 | [0827-making-a-large-island](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0827-making-a-large-island) |
+| [0875-koko-eating-bananas](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0875-koko-eating-bananas) |
 | [0904-fruit-into-baskets](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0904-fruit-into-baskets) |
 | [0930-binary-subarrays-with-sum](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0930-binary-subarrays-with-sum) |
 | [0931-minimum-falling-path-sum](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0931-minimum-falling-path-sum) |
@@ -292,6 +293,7 @@
 | [0300-longest-increasing-subsequence](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0300-longest-increasing-subsequence) |
 | [0349-intersection-of-two-arrays](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0349-intersection-of-two-arrays) |
 | [0540-single-element-in-a-sorted-array](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0540-single-element-in-a-sorted-array) |
+| [0875-koko-eating-bananas](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0875-koko-eating-bananas) |
 ## Bit Manipulation
 |  |
 | ------- |
