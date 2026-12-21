@@ -36,6 +36,7 @@
 | [0410-split-array-largest-sum](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0410-split-array-largest-sum) |
 | [0416-partition-equal-subset-sum](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0416-partition-equal-subset-sum) |
 | [0421-maximum-xor-of-two-numbers-in-an-array](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0421-maximum-xor-of-two-numbers-in-an-array) |
+| [0435-non-overlapping-intervals](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0435-non-overlapping-intervals) |
 | [0494-target-sum](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0494-target-sum) |
 | [0518-coin-change-ii](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0518-coin-change-ii) |
 | [0540-single-element-in-a-sorted-array](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0540-single-element-in-a-sorted-array) |
@@ -144,6 +145,7 @@
 | [0368-largest-divisible-subset](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0368-largest-divisible-subset) |
 | [0410-split-array-largest-sum](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0410-split-array-largest-sum) |
 | [0416-partition-equal-subset-sum](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0416-partition-equal-subset-sum) |
+| [0435-non-overlapping-intervals](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0435-non-overlapping-intervals) |
 | [0494-target-sum](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0494-target-sum) |
 | [0516-longest-palindromic-subsequence](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0516-longest-palindromic-subsequence) |
 | [0518-coin-change-ii](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0518-coin-change-ii) |
@@ -324,6 +326,7 @@
 | [0268-missing-number](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0349-intersection-of-two-arrays) |
 | [0368-largest-divisible-subset](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0368-largest-divisible-subset) |
+| [0435-non-overlapping-intervals](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0435-non-overlapping-intervals) |
 | [1048-longest-string-chain](https://github.com/irfankhan-nitr/leetcode.org/tree/master/1048-longest-string-chain) |
 | [1547-minimum-cost-to-cut-a-stick](https://github.com/irfankhan-nitr/leetcode.org/tree/master/1547-minimum-cost-to-cut-a-stick) |
 | [1552-magnetic-force-between-two-balls](https://github.com/irfankhan-nitr/leetcode.org/tree/master/1552-magnetic-force-between-two-balls) |
@@ -348,6 +351,7 @@
 | [0044-wildcard-matching](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0044-wildcard-matching) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0410-split-array-largest-sum](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0410-split-array-largest-sum) |
+| [0435-non-overlapping-intervals](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0435-non-overlapping-intervals) |
 | [0714-best-time-to-buy-and-sell-stock-with-transaction-fee](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0714-best-time-to-buy-and-sell-stock-with-transaction-fee) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 ## Knapsack Problem
