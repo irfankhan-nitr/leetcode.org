@@ -10,6 +10,7 @@
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0048-rotate-image](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0048-rotate-image) |
 | [0053-maximum-subarray](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0053-maximum-subarray) |
+| [0056-merge-intervals](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0056-merge-intervals) |
 | [0063-unique-paths-ii](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0063-unique-paths-ii) |
 | [0066-plus-one](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0066-plus-one) |
 | [0073-set-matrix-zeroes](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0073-set-matrix-zeroes) |
@@ -317,6 +318,7 @@
 |  |
 | ------- |
 | [0015-3sum](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0015-3sum) |
+| [0056-merge-intervals](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0056-merge-intervals) |
 | [0075-sort-colors](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0088-merge-sorted-array) |
 | [0268-missing-number](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0268-missing-number) |
@@ -413,6 +415,7 @@
 ## Quicksort
 |  |
 | ------- |
+| [0056-merge-intervals](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0056-merge-intervals) |
 | [0075-sort-colors](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0075-sort-colors) |
 ## Bubble Sort
 |  |
