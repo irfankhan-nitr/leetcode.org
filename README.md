@@ -10,6 +10,7 @@
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0048-rotate-image](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0048-rotate-image) |
 | [0053-maximum-subarray](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0053-maximum-subarray) |
+| [0055-jump-game](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0055-jump-game) |
 | [0056-merge-intervals](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0056-merge-intervals) |
 | [0057-insert-interval](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0057-insert-interval) |
 | [0063-unique-paths-ii](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0063-unique-paths-ii) |
@@ -125,6 +126,7 @@
 | [0005-longest-palindromic-substring](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0005-longest-palindromic-substring) |
 | [0044-wildcard-matching](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0044-wildcard-matching) |
 | [0053-maximum-subarray](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0053-maximum-subarray) |
+| [0055-jump-game](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0055-jump-game) |
 | [0062-unique-paths](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0062-unique-paths) |
 | [0063-unique-paths-ii](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0063-unique-paths-ii) |
 | [0070-climbing-stairs](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0070-climbing-stairs) |
@@ -354,6 +356,7 @@
 |  |
 | ------- |
 | [0044-wildcard-matching](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0044-wildcard-matching) |
+| [0055-jump-game](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0055-jump-game) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0410-split-array-largest-sum](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0410-split-array-largest-sum) |
 | [0435-non-overlapping-intervals](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0435-non-overlapping-intervals) |
