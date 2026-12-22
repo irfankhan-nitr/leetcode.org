@@ -43,6 +43,7 @@
 | [0455-assign-cookies](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0455-assign-cookies) |
 | [0494-target-sum](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0494-target-sum) |
 | [0496-next-greater-element-i](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0496-next-greater-element-i) |
+| [0503-next-greater-element-ii](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0503-next-greater-element-ii) |
 | [0518-coin-change-ii](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0518-coin-change-ii) |
 | [0540-single-element-in-a-sorted-array](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0540-single-element-in-a-sorted-array) |
 | [0673-number-of-longest-increasing-subsequence](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0673-number-of-longest-increasing-subsequence) |
@@ -433,6 +434,7 @@
 |  |
 | ------- |
 | [0496-next-greater-element-i](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0496-next-greater-element-i) |
+| [0503-next-greater-element-ii](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0503-next-greater-element-ii) |
 | [0678-valid-parenthesis-string](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0678-valid-parenthesis-string) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1021-remove-outermost-parentheses](https://github.com/irfankhan-nitr/leetcode.org/tree/master/1021-remove-outermost-parentheses) |
@@ -487,4 +489,5 @@
 |  |
 | ------- |
 | [0496-next-greater-element-i](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0496-next-greater-element-i) |
+| [0503-next-greater-element-ii](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0503-next-greater-element-ii) |
 <!---LeetCode Topics End-->
