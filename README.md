@@ -49,6 +49,7 @@
 | [0540-single-element-in-a-sorted-array](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0540-single-element-in-a-sorted-array) |
 | [0673-number-of-longest-increasing-subsequence](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0673-number-of-longest-increasing-subsequence) |
 | [0714-best-time-to-buy-and-sell-stock-with-transaction-fee](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0714-best-time-to-buy-and-sell-stock-with-transaction-fee) |
+| [0735-asteroid-collision](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0735-asteroid-collision) |
 | [0827-making-a-large-island](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0827-making-a-large-island) |
 | [0860-lemonade-change](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0860-lemonade-change) |
 | [0875-koko-eating-bananas](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0875-koko-eating-bananas) |
@@ -440,12 +441,14 @@
 | [0496-next-greater-element-i](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0503-next-greater-element-ii) |
 | [0678-valid-parenthesis-string](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0678-valid-parenthesis-string) |
+| [0735-asteroid-collision](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0735-asteroid-collision) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1021-remove-outermost-parentheses](https://github.com/irfankhan-nitr/leetcode.org/tree/master/1021-remove-outermost-parentheses) |
 | [1106-parsing-a-boolean-expression](https://github.com/irfankhan-nitr/leetcode.org/tree/master/1106-parsing-a-boolean-expression) |
 ## Simulation
 |  |
 | ------- |
+| [0735-asteroid-collision](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0735-asteroid-collision) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/irfankhan-nitr/leetcode.org/tree/master/2149-rearrange-array-elements-by-sign) |
 ## Quicksort
 |  |
