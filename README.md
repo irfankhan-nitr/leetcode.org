@@ -264,6 +264,7 @@
 | [0003-longest-substring-without-repeating-characters](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0005-longest-palindromic-substring](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0005-longest-palindromic-substring) |
 | [0008-string-to-integer-atoi](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0008-string-to-integer-atoi) |
+| [0020-valid-parentheses](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0020-valid-parentheses) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0038-count-and-say](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0038-count-and-say) |
 | [0044-wildcard-matching](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0044-wildcard-matching) |
@@ -439,6 +440,7 @@
 ## Stack
 |  |
 | ------- |
+| [0020-valid-parentheses](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0020-valid-parentheses) |
 | [0042-trapping-rain-water](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0042-trapping-rain-water) |
 | [0402-remove-k-digits](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0402-remove-k-digits) |
 | [0496-next-greater-element-i](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0496-next-greater-element-i) |
@@ -489,6 +491,7 @@
 ## Bracket Sequences
 |  |
 | ------- |
+| [0020-valid-parentheses](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0020-valid-parentheses) |
 | [0678-valid-parenthesis-string](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0678-valid-parenthesis-string) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1021-remove-outermost-parentheses](https://github.com/irfankhan-nitr/leetcode.org/tree/master/1021-remove-outermost-parentheses) |
