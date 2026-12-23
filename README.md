@@ -273,6 +273,7 @@
 | [0139-word-break](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0139-word-break) |
 | [0151-reverse-words-in-a-string](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0151-reverse-words-in-a-string) |
 | [0171-excel-sheet-column-number](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0171-excel-sheet-column-number) |
+| [0402-remove-k-digits](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0402-remove-k-digits) |
 | [0424-longest-repeating-character-replacement](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0424-longest-repeating-character-replacement) |
 | [0516-longest-palindromic-subsequence](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0516-longest-palindromic-subsequence) |
 | [0583-delete-operation-for-two-strings](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0583-delete-operation-for-two-strings) |
@@ -374,6 +375,7 @@
 | [0045-jump-game-ii](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0045-jump-game-ii) |
 | [0055-jump-game](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0055-jump-game) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
+| [0402-remove-k-digits](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0402-remove-k-digits) |
 | [0410-split-array-largest-sum](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0410-split-array-largest-sum) |
 | [0435-non-overlapping-intervals](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0435-non-overlapping-intervals) |
 | [0455-assign-cookies](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0455-assign-cookies) |
@@ -438,6 +440,7 @@
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0042-trapping-rain-water) |
+| [0402-remove-k-digits](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0402-remove-k-digits) |
 | [0496-next-greater-element-i](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0503-next-greater-element-ii) |
 | [0678-valid-parenthesis-string](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0678-valid-parenthesis-string) |
@@ -496,6 +499,7 @@
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0042-trapping-rain-water) |
+| [0402-remove-k-digits](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0402-remove-k-digits) |
 | [0496-next-greater-element-i](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0503-next-greater-element-ii) |
 <!---LeetCode Topics End-->
