@@ -30,6 +30,7 @@
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0188-best-time-to-buy-and-sell-stock-iv](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0188-best-time-to-buy-and-sell-stock-iv) |
 | [0198-house-robber](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0198-house-robber) |
+| [0200-number-of-islands](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0200-number-of-islands) |
 | [0213-house-robber-ii](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0213-house-robber-ii) |
 | [0215-kth-largest-element-in-an-array](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0215-kth-largest-element-in-an-array) |
 | [0268-missing-number](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0268-missing-number) |
@@ -93,6 +94,7 @@
 |  |
 | ------- |
 | [0110-balanced-binary-tree](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0110-balanced-binary-tree) |
+| [0200-number-of-islands](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0200-number-of-islands) |
 | [0547-number-of-provinces](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0547-number-of-provinces) |
 | [0743-network-delay-time](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0743-network-delay-time) |
 | [0785-is-graph-bipartite](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0785-is-graph-bipartite) |
@@ -103,6 +105,7 @@
 ## Breadth-First Search
 |  |
 | ------- |
+| [0200-number-of-islands](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0200-number-of-islands) |
 | [0322-coin-change](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0322-coin-change) |
 | [0547-number-of-provinces](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0547-number-of-provinces) |
 | [0743-network-delay-time](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0743-network-delay-time) |
@@ -112,6 +115,7 @@
 ## Union-Find
 |  |
 | ------- |
+| [0200-number-of-islands](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0200-number-of-islands) |
 | [0547-number-of-provinces](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0547-number-of-provinces) |
 | [0785-is-graph-bipartite](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0785-is-graph-bipartite) |
 | [0827-making-a-large-island](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0827-making-a-large-island) |
@@ -227,6 +231,7 @@
 | [0048-rotate-image](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0048-rotate-image) |
 | [0063-unique-paths-ii](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0063-unique-paths-ii) |
 | [0073-set-matrix-zeroes](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0073-set-matrix-zeroes) |
+| [0200-number-of-islands](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0200-number-of-islands) |
 | [0827-making-a-large-island](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0827-making-a-large-island) |
 | [0931-minimum-falling-path-sum](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0931-minimum-falling-path-sum) |
 | [1277-count-square-submatrices-with-all-ones](https://github.com/irfankhan-nitr/leetcode.org/tree/master/1277-count-square-submatrices-with-all-ones) |
