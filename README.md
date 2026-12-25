@@ -108,6 +108,7 @@
 ## Breadth-First Search
 |  |
 | ------- |
+| [0127-word-ladder](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0127-word-ladder) |
 | [0200-number-of-islands](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0200-number-of-islands) |
 | [0207-course-schedule](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0207-course-schedule) |
 | [0210-course-schedule-ii](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0210-course-schedule-ii) |
@@ -252,6 +253,7 @@
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0073-set-matrix-zeroes](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0073-set-matrix-zeroes) |
+| [0127-word-ladder](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0127-word-ladder) |
 | [0139-word-break](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0139-word-break) |
 | [0268-missing-number](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0268-missing-number) |
 | [0347-top-k-frequent-elements](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0347-top-k-frequent-elements) |
@@ -305,6 +307,7 @@
 | [0044-wildcard-matching](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0044-wildcard-matching) |
 | [0072-edit-distance](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0072-edit-distance) |
 | [0115-distinct-subsequences](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0115-distinct-subsequences) |
+| [0127-word-ladder](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0127-word-ladder) |
 | [0132-palindrome-partitioning-ii](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0132-palindrome-partitioning-ii) |
 | [0139-word-break](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0139-word-break) |
 | [0151-reverse-words-in-a-string](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0151-reverse-words-in-a-string) |
@@ -597,4 +600,8 @@
 |  |
 | ------- |
 | [0802-find-eventual-safe-states](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0802-find-eventual-safe-states) |
+## Bidirectional Search
+|  |
+| ------- |
+| [0127-word-ladder](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0127-word-ladder) |
 <!---LeetCode Topics End-->
