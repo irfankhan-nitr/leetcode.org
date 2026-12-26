@@ -3,38 +3,37 @@ public:
     int countPaths(int n, vector<vector<int>>& roads) {
         vector<vector<pair<int,int>>> adjls(n);
         for(int i=0;i<roads.size();i++){
-          adjls[roads[i][0]].push_back({roads[i][1],roads[i][2]});
-          adjls[roads[i][1]].push_back({roads[i][0],roads[i][2]});
+            adjls[roads[i][0]].push_back({roads[i][1],roads[i][2]});
+            adjls[roads[i][1]].push_back({roads[i][0],roads[i][2]});
         }
-        priority_queue<pair<long long,int>,
-               vector<pair<long long,int>>,
-               greater<pair<long long,int>>> pq;
-        vector<long long > dist(n,LLONG_MAX);
+        const int mod=1e9+7;
         vector<long long> ways(n,0);
+        vector<long long> dis(n,LLONG_MAX);
+        priority_queue<pair<long long,int>,vector<pair<long long,int>>,greater<pair<long long,int>>> pq;
         pq.push({0,0});
-        dist[0]=0;
         ways[0]=1;
+        dis[0]=0;
         while(!pq.empty()){
-            int u=pq.top().second;
-            long long dis=pq.top().first;
-             pq.pop();
-            for(auto it : adjls[u]){
-            int  v=it.first;
-            long long newdis=dis+it.second;
-            if(newdis<dist[v]){
-                dist[v]=newdis;
-                ways[v]=ways[u];
-                pq.push({newdis,v});
+       long long d=pq.top().first;
+       int node=pq.top().second;
+       pq.pop();
 
-            }
-            else if(newdis==dist[v]){
-                ways[v]=(ways[v]+ways[u])%(1000000007LL) ;
-            }
+       for(auto it : adjls[node]){
+        long long time=it.second;
+        int adjnode=it.first;
+        if(d+time<dis[adjnode]){
+            ways[adjnode]=ways[node];
+            dis[adjnode]=d+time;
+            pq.push({d+time,adjnode});
+        }
+        else if(d+time==dis[adjnode]){
+            ways[adjnode]=(ways[adjnode]+ways[node])%mod;
+        }
+       }
 
-            }
-             
+ 
 
         }
 
-      return ways[n-1] ;}
+return ways[n-1];    }
 };
