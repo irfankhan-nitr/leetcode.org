@@ -90,6 +90,7 @@
 | [0326-power-of-three](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0326-power-of-three) |
 | [0368-largest-divisible-subset](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0368-largest-divisible-subset) |
 | [1248-count-number-of-nice-subarrays](https://github.com/irfankhan-nitr/leetcode.org/tree/master/1248-count-number-of-nice-subarrays) |
+| [3894-traffic-signal-color](https://github.com/irfankhan-nitr/leetcode.org/tree/master/3894-traffic-signal-color) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -326,6 +327,7 @@
 | [1312-minimum-insertion-steps-to-make-a-string-palindrome](https://github.com/irfankhan-nitr/leetcode.org/tree/master/1312-minimum-insertion-steps-to-make-a-string-palindrome) |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/irfankhan-nitr/leetcode.org/tree/master/1358-number-of-substrings-containing-all-three-characters) |
 | [2484-count-palindromic-subsequences](https://github.com/irfankhan-nitr/leetcode.org/tree/master/2484-count-palindromic-subsequences) |
+| [3894-traffic-signal-color](https://github.com/irfankhan-nitr/leetcode.org/tree/master/3894-traffic-signal-color) |
 ## String Matching
 |  |
 | ------- |
@@ -505,6 +507,7 @@
 | ------- |
 | [0735-asteroid-collision](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0735-asteroid-collision) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/irfankhan-nitr/leetcode.org/tree/master/2149-rearrange-array-elements-by-sign) |
+| [3894-traffic-signal-color](https://github.com/irfankhan-nitr/leetcode.org/tree/master/3894-traffic-signal-color) |
 ## Quicksort
 |  |
 | ------- |
