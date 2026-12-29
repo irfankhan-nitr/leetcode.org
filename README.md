@@ -98,6 +98,7 @@
 | [0101-symmetric-tree](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0101-symmetric-tree) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0110-balanced-binary-tree](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0110-balanced-binary-tree) |
+| [0199-binary-tree-right-side-view](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0199-binary-tree-right-side-view) |
 | [0200-number-of-islands](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0200-number-of-islands) |
 | [0207-course-schedule](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0207-course-schedule) |
 | [0210-course-schedule-ii](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0210-course-schedule-ii) |
@@ -118,6 +119,7 @@
 | [0103-binary-tree-zigzag-level-order-traversal](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0103-binary-tree-zigzag-level-order-traversal) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0127-word-ladder](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0127-word-ladder) |
+| [0199-binary-tree-right-side-view](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0199-binary-tree-right-side-view) |
 | [0200-number-of-islands](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0200-number-of-islands) |
 | [0207-course-schedule](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0207-course-schedule) |
 | [0210-course-schedule-ii](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0210-course-schedule-ii) |
@@ -364,6 +366,7 @@
 | [0103-binary-tree-zigzag-level-order-traversal](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0103-binary-tree-zigzag-level-order-traversal) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0110-balanced-binary-tree](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0110-balanced-binary-tree) |
+| [0199-binary-tree-right-side-view](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0199-binary-tree-right-side-view) |
 | [0543-diameter-of-binary-tree](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0543-diameter-of-binary-tree) |
 | [0703-kth-largest-element-in-a-stream](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0703-kth-largest-element-in-a-stream) |
 ## Binary Tree
@@ -374,6 +377,7 @@
 | [0103-binary-tree-zigzag-level-order-traversal](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0103-binary-tree-zigzag-level-order-traversal) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0110-balanced-binary-tree](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0110-balanced-binary-tree) |
+| [0199-binary-tree-right-side-view](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0199-binary-tree-right-side-view) |
 | [0543-diameter-of-binary-tree](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0543-diameter-of-binary-tree) |
 | [0703-kth-largest-element-in-a-stream](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0703-kth-largest-element-in-a-stream) |
 ## Binary Search
