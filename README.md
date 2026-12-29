@@ -95,6 +95,7 @@
 |  |
 | ------- |
 | [0100-same-tree](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0100-same-tree) |
+| [0104-maximum-depth-of-binary-tree](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0110-balanced-binary-tree](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0110-balanced-binary-tree) |
 | [0200-number-of-islands](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0200-number-of-islands) |
 | [0207-course-schedule](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0207-course-schedule) |
@@ -111,6 +112,7 @@
 |  |
 | ------- |
 | [0100-same-tree](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0100-same-tree) |
+| [0104-maximum-depth-of-binary-tree](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0127-word-ladder](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0127-word-ladder) |
 | [0200-number-of-islands](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0200-number-of-islands) |
 | [0207-course-schedule](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0207-course-schedule) |
@@ -354,12 +356,14 @@
 |  |
 | ------- |
 | [0100-same-tree](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0100-same-tree) |
+| [0104-maximum-depth-of-binary-tree](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0110-balanced-binary-tree](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0110-balanced-binary-tree) |
 | [0703-kth-largest-element-in-a-stream](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0703-kth-largest-element-in-a-stream) |
 ## Binary Tree
 |  |
 | ------- |
 | [0100-same-tree](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0100-same-tree) |
+| [0104-maximum-depth-of-binary-tree](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0110-balanced-binary-tree](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0110-balanced-binary-tree) |
 | [0703-kth-largest-element-in-a-stream](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0703-kth-largest-element-in-a-stream) |
 ## Binary Search
