@@ -15,8 +15,7 @@ public:
         if(p==NULL and q==NULL) return true;
         if((p==NULL and q!=NULL) || (p!=NULL and q==NULL)) return false;
         if(p->val !=q->val) return false;
-        if((p->left==NULL and q->left!=NULL) || (p->left!=NULL and q->left==NULL)) return false;
-        if((p->right==NULL and q->right!=NULL) || (p->right!=NULL and q->right==NULL)) return false;
+       
      return (isSameTree(p->left,q->left)) and isSameTree(p->right,q->right);
     }
 };
