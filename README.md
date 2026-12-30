@@ -61,6 +61,7 @@
 | [0904-fruit-into-baskets](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0904-fruit-into-baskets) |
 | [0930-binary-subarrays-with-sum](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0930-binary-subarrays-with-sum) |
 | [0931-minimum-falling-path-sum](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0931-minimum-falling-path-sum) |
+| [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/irfankhan-nitr/leetcode.org/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/irfankhan-nitr/leetcode.org/tree/master/1011-capacity-to-ship-packages-within-d-days) |
 | [1043-partition-array-for-maximum-sum](https://github.com/irfankhan-nitr/leetcode.org/tree/master/1043-partition-array-for-maximum-sum) |
 | [1048-longest-string-chain](https://github.com/irfankhan-nitr/leetcode.org/tree/master/1048-longest-string-chain) |
@@ -373,6 +374,7 @@
 | [0543-diameter-of-binary-tree](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0543-diameter-of-binary-tree) |
 | [0701-insert-into-a-binary-search-tree](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0701-insert-into-a-binary-search-tree) |
 | [0703-kth-largest-element-in-a-stream](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0703-kth-largest-element-in-a-stream) |
+| [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/irfankhan-nitr/leetcode.org/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
 ## Binary Tree
 |  |
 | ------- |
@@ -387,6 +389,7 @@
 | [0543-diameter-of-binary-tree](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0543-diameter-of-binary-tree) |
 | [0701-insert-into-a-binary-search-tree](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0701-insert-into-a-binary-search-tree) |
 | [0703-kth-largest-element-in-a-stream](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0703-kth-largest-element-in-a-stream) |
+| [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/irfankhan-nitr/leetcode.org/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
 ## Binary Search
 |  |
 | ------- |
@@ -530,6 +533,7 @@
 | [0735-asteroid-collision](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0735-asteroid-collision) |
 | [0901-online-stock-span](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0901-online-stock-span) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0921-minimum-add-to-make-parentheses-valid) |
+| [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/irfankhan-nitr/leetcode.org/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
 | [1021-remove-outermost-parentheses](https://github.com/irfankhan-nitr/leetcode.org/tree/master/1021-remove-outermost-parentheses) |
 | [1106-parsing-a-boolean-expression](https://github.com/irfankhan-nitr/leetcode.org/tree/master/1106-parsing-a-boolean-expression) |
 | [2104-sum-of-subarray-ranges](https://github.com/irfankhan-nitr/leetcode.org/tree/master/2104-sum-of-subarray-ranges) |
@@ -592,6 +596,7 @@
 | [0496-next-greater-element-i](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0503-next-greater-element-ii) |
 | [0901-online-stock-span](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0901-online-stock-span) |
+| [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/irfankhan-nitr/leetcode.org/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
 | [2104-sum-of-subarray-ranges](https://github.com/irfankhan-nitr/leetcode.org/tree/master/2104-sum-of-subarray-ranges) |
 ## Design
 |  |
@@ -624,6 +629,7 @@
 | [0230-kth-smallest-element-in-a-bst](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0230-kth-smallest-element-in-a-bst) |
 | [0701-insert-into-a-binary-search-tree](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0701-insert-into-a-binary-search-tree) |
 | [0703-kth-largest-element-in-a-stream](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0703-kth-largest-element-in-a-stream) |
+| [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/irfankhan-nitr/leetcode.org/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
 ## Directed Acyclic Graph
 |  |
 | ------- |
