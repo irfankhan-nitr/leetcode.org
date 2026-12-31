@@ -63,6 +63,7 @@
 | [0904-fruit-into-baskets](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0904-fruit-into-baskets) |
 | [0930-binary-subarrays-with-sum](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0930-binary-subarrays-with-sum) |
 | [0931-minimum-falling-path-sum](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0931-minimum-falling-path-sum) |
+| [0974-subarray-sums-divisible-by-k](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0974-subarray-sums-divisible-by-k) |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/irfankhan-nitr/leetcode.org/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/irfankhan-nitr/leetcode.org/tree/master/1011-capacity-to-ship-packages-within-d-days) |
 | [1043-partition-array-for-maximum-sum](https://github.com/irfankhan-nitr/leetcode.org/tree/master/1043-partition-array-for-maximum-sum) |
@@ -289,6 +290,7 @@
 | [0904-fruit-into-baskets](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0904-fruit-into-baskets) |
 | [0930-binary-subarrays-with-sum](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0930-binary-subarrays-with-sum) |
 | [0947-most-stones-removed-with-same-row-or-column](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0947-most-stones-removed-with-same-row-or-column) |
+| [0974-subarray-sums-divisible-by-k](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0974-subarray-sums-divisible-by-k) |
 | [1048-longest-string-chain](https://github.com/irfankhan-nitr/leetcode.org/tree/master/1048-longest-string-chain) |
 | [1248-count-number-of-nice-subarrays](https://github.com/irfankhan-nitr/leetcode.org/tree/master/1248-count-number-of-nice-subarrays) |
 | [1331-rank-transform-of-an-array](https://github.com/irfankhan-nitr/leetcode.org/tree/master/1331-rank-transform-of-an-array) |
@@ -592,6 +594,7 @@
 | ------- |
 | [0410-split-array-largest-sum](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0410-split-array-largest-sum) |
 | [0930-binary-subarrays-with-sum](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0930-binary-subarrays-with-sum) |
+| [0974-subarray-sums-divisible-by-k](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0974-subarray-sums-divisible-by-k) |
 | [1248-count-number-of-nice-subarrays](https://github.com/irfankhan-nitr/leetcode.org/tree/master/1248-count-number-of-nice-subarrays) |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/irfankhan-nitr/leetcode.org/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
 | [2406-divide-intervals-into-minimum-number-of-groups](https://github.com/irfankhan-nitr/leetcode.org/tree/master/2406-divide-intervals-into-minimum-number-of-groups) |
