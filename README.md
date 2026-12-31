@@ -84,6 +84,7 @@
 | [2104-sum-of-subarray-ranges](https://github.com/irfankhan-nitr/leetcode.org/tree/master/2104-sum-of-subarray-ranges) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/irfankhan-nitr/leetcode.org/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2226-maximum-candies-allocated-to-k-children](https://github.com/irfankhan-nitr/leetcode.org/tree/master/2226-maximum-candies-allocated-to-k-children) |
+| [2381-shifting-letters-ii](https://github.com/irfankhan-nitr/leetcode.org/tree/master/2381-shifting-letters-ii) |
 | [2406-divide-intervals-into-minimum-number-of-groups](https://github.com/irfankhan-nitr/leetcode.org/tree/master/2406-divide-intervals-into-minimum-number-of-groups) |
 | [2594-minimum-time-to-repair-cars](https://github.com/irfankhan-nitr/leetcode.org/tree/master/2594-minimum-time-to-repair-cars) |
 ## Math
@@ -356,6 +357,7 @@
 | [1143-longest-common-subsequence](https://github.com/irfankhan-nitr/leetcode.org/tree/master/1143-longest-common-subsequence) |
 | [1312-minimum-insertion-steps-to-make-a-string-palindrome](https://github.com/irfankhan-nitr/leetcode.org/tree/master/1312-minimum-insertion-steps-to-make-a-string-palindrome) |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/irfankhan-nitr/leetcode.org/tree/master/1358-number-of-substrings-containing-all-three-characters) |
+| [2381-shifting-letters-ii](https://github.com/irfankhan-nitr/leetcode.org/tree/master/2381-shifting-letters-ii) |
 | [2484-count-palindromic-subsequences](https://github.com/irfankhan-nitr/leetcode.org/tree/master/2484-count-palindromic-subsequences) |
 | [3894-traffic-signal-color](https://github.com/irfankhan-nitr/leetcode.org/tree/master/3894-traffic-signal-color) |
 ## String Matching
@@ -607,6 +609,7 @@
 | [0974-subarray-sums-divisible-by-k](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0974-subarray-sums-divisible-by-k) |
 | [1248-count-number-of-nice-subarrays](https://github.com/irfankhan-nitr/leetcode.org/tree/master/1248-count-number-of-nice-subarrays) |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/irfankhan-nitr/leetcode.org/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
+| [2381-shifting-letters-ii](https://github.com/irfankhan-nitr/leetcode.org/tree/master/2381-shifting-letters-ii) |
 | [2406-divide-intervals-into-minimum-number-of-groups](https://github.com/irfankhan-nitr/leetcode.org/tree/master/2406-divide-intervals-into-minimum-number-of-groups) |
 ## Bracket Sequences
 |  |
