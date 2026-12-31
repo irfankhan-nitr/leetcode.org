@@ -83,6 +83,7 @@
 | [1911-maximum-alternating-subsequence-sum](https://github.com/irfankhan-nitr/leetcode.org/tree/master/1911-maximum-alternating-subsequence-sum) |
 | [2104-sum-of-subarray-ranges](https://github.com/irfankhan-nitr/leetcode.org/tree/master/2104-sum-of-subarray-ranges) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/irfankhan-nitr/leetcode.org/tree/master/2149-rearrange-array-elements-by-sign) |
+| [2226-maximum-candies-allocated-to-k-children](https://github.com/irfankhan-nitr/leetcode.org/tree/master/2226-maximum-candies-allocated-to-k-children) |
 | [2406-divide-intervals-into-minimum-number-of-groups](https://github.com/irfankhan-nitr/leetcode.org/tree/master/2406-divide-intervals-into-minimum-number-of-groups) |
 | [2594-minimum-time-to-repair-cars](https://github.com/irfankhan-nitr/leetcode.org/tree/master/2594-minimum-time-to-repair-cars) |
 ## Math
@@ -430,6 +431,7 @@
 | [1283-find-the-smallest-divisor-given-a-threshold](https://github.com/irfankhan-nitr/leetcode.org/tree/master/1283-find-the-smallest-divisor-given-a-threshold) |
 | [1482-minimum-number-of-days-to-make-m-bouquets](https://github.com/irfankhan-nitr/leetcode.org/tree/master/1482-minimum-number-of-days-to-make-m-bouquets) |
 | [1552-magnetic-force-between-two-balls](https://github.com/irfankhan-nitr/leetcode.org/tree/master/1552-magnetic-force-between-two-balls) |
+| [2226-maximum-candies-allocated-to-k-children](https://github.com/irfankhan-nitr/leetcode.org/tree/master/2226-maximum-candies-allocated-to-k-children) |
 | [2594-minimum-time-to-repair-cars](https://github.com/irfankhan-nitr/leetcode.org/tree/master/2594-minimum-time-to-repair-cars) |
 ## Bit Manipulation
 |  |
