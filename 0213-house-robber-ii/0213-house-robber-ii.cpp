@@ -1,34 +1,19 @@
 class Solution {
 public:
-    
+   int solve(int i,vector<int>&arr,int n,vector<int> &dp){
+    if(i>=n) return 0;
+    if(dp[i]!=-1) return dp[i];
+    int sum1=arr[i]+solve(i+2,arr,n,dp);
+    int sum2=solve(i+1,arr,n,dp);
+    return dp[i]=max(sum1,sum2);
+   }
+
     int rob(vector<int>& nums) {
-        int prev2=0;
-        int n=nums.size();
-        if(n==1) return nums[0];
-        int prev1=nums[0];
-        int curr=0;
-        int take=0;
-        int nottake=0;
-        for(int i=1;i<n-1;i++){
-         take=nums[i]+prev2;
-            nottake=prev1;
-             curr=max(take,nottake);
-             prev2=prev1;
-             prev1=curr;
-        }
-        int t=prev1;
-         prev2=0;
-         prev1=nums[1];
-         curr=0;
-        take=0;
-         nottake=0;
-        for(int i=2;i<n;i++){
-         take=nums[i]+prev2;
-            nottake=prev1;
-             curr=max(take,nottake);
-             prev2=prev1;
-             prev1=curr;
-        }
-        return max(t,prev1);
+        if(nums.size()==1) return nums[0];
+        vector<int> dp1(nums.size(),-1);
+        vector<int> dp(nums.size(),-1);
+        return max(solve(0,nums,nums.size()-1,dp),solve(1,nums,nums.size(),dp1));
+        
+
     }
 };
