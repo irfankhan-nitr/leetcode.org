@@ -79,6 +79,7 @@
 | [1547-minimum-cost-to-cut-a-stick](https://github.com/irfankhan-nitr/leetcode.org/tree/master/1547-minimum-cost-to-cut-a-stick) |
 | [1552-magnetic-force-between-two-balls](https://github.com/irfankhan-nitr/leetcode.org/tree/master/1552-magnetic-force-between-two-balls) |
 | [1642-furthest-building-you-can-reach](https://github.com/irfankhan-nitr/leetcode.org/tree/master/1642-furthest-building-you-can-reach) |
+| [1696-jump-game-vi](https://github.com/irfankhan-nitr/leetcode.org/tree/master/1696-jump-game-vi) |
 | [1707-maximum-xor-with-an-element-from-array](https://github.com/irfankhan-nitr/leetcode.org/tree/master/1707-maximum-xor-with-an-element-from-array) |
 | [1911-maximum-alternating-subsequence-sum](https://github.com/irfankhan-nitr/leetcode.org/tree/master/1911-maximum-alternating-subsequence-sum) |
 | [2104-sum-of-subarray-ranges](https://github.com/irfankhan-nitr/leetcode.org/tree/master/2104-sum-of-subarray-ranges) |
@@ -226,6 +227,7 @@
 | [1312-minimum-insertion-steps-to-make-a-string-palindrome](https://github.com/irfankhan-nitr/leetcode.org/tree/master/1312-minimum-insertion-steps-to-make-a-string-palindrome) |
 | [1334-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance](https://github.com/irfankhan-nitr/leetcode.org/tree/master/1334-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance) |
 | [1547-minimum-cost-to-cut-a-stick](https://github.com/irfankhan-nitr/leetcode.org/tree/master/1547-minimum-cost-to-cut-a-stick) |
+| [1696-jump-game-vi](https://github.com/irfankhan-nitr/leetcode.org/tree/master/1696-jump-game-vi) |
 | [1911-maximum-alternating-subsequence-sum](https://github.com/irfankhan-nitr/leetcode.org/tree/master/1911-maximum-alternating-subsequence-sum) |
 | [1976-number-of-ways-to-arrive-at-destination](https://github.com/irfankhan-nitr/leetcode.org/tree/master/1976-number-of-ways-to-arrive-at-destination) |
 | [2484-count-palindromic-subsequences](https://github.com/irfankhan-nitr/leetcode.org/tree/master/2484-count-palindromic-subsequences) |
@@ -265,6 +267,7 @@
 | [0703-kth-largest-element-in-a-stream](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0703-kth-largest-element-in-a-stream) |
 | [0743-network-delay-time](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0743-network-delay-time) |
 | [1642-furthest-building-you-can-reach](https://github.com/irfankhan-nitr/leetcode.org/tree/master/1642-furthest-building-you-can-reach) |
+| [1696-jump-game-vi](https://github.com/irfankhan-nitr/leetcode.org/tree/master/1696-jump-game-vi) |
 | [2406-divide-intervals-into-minimum-number-of-groups](https://github.com/irfankhan-nitr/leetcode.org/tree/master/2406-divide-intervals-into-minimum-number-of-groups) |
 ## Matrix
 |  |
@@ -685,4 +688,12 @@
 |  |
 | ------- |
 | [0543-diameter-of-binary-tree](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0543-diameter-of-binary-tree) |
+## Queue
+|  |
+| ------- |
+| [1696-jump-game-vi](https://github.com/irfankhan-nitr/leetcode.org/tree/master/1696-jump-game-vi) |
+## Monotonic Queue
+|  |
+| ------- |
+| [1696-jump-game-vi](https://github.com/irfankhan-nitr/leetcode.org/tree/master/1696-jump-game-vi) |
 <!---LeetCode Topics End-->
