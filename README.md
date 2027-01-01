@@ -65,6 +65,7 @@
 | [0904-fruit-into-baskets](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0904-fruit-into-baskets) |
 | [0930-binary-subarrays-with-sum](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0930-binary-subarrays-with-sum) |
 | [0931-minimum-falling-path-sum](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0931-minimum-falling-path-sum) |
+| [0954-array-of-doubled-pairs](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0954-array-of-doubled-pairs) |
 | [0974-subarray-sums-divisible-by-k](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0974-subarray-sums-divisible-by-k) |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/irfankhan-nitr/leetcode.org/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/irfankhan-nitr/leetcode.org/tree/master/1011-capacity-to-ship-packages-within-d-days) |
@@ -305,6 +306,7 @@
 | [0904-fruit-into-baskets](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0904-fruit-into-baskets) |
 | [0930-binary-subarrays-with-sum](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0930-binary-subarrays-with-sum) |
 | [0947-most-stones-removed-with-same-row-or-column](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0947-most-stones-removed-with-same-row-or-column) |
+| [0954-array-of-doubled-pairs](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0954-array-of-doubled-pairs) |
 | [0974-subarray-sums-divisible-by-k](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0974-subarray-sums-divisible-by-k) |
 | [1048-longest-string-chain](https://github.com/irfankhan-nitr/leetcode.org/tree/master/1048-longest-string-chain) |
 | [1248-count-number-of-nice-subarrays](https://github.com/irfankhan-nitr/leetcode.org/tree/master/1248-count-number-of-nice-subarrays) |
@@ -466,6 +468,7 @@
 | [0455-assign-cookies](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0455-assign-cookies) |
 | [0621-task-scheduler](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0621-task-scheduler) |
 | [0846-hand-of-straights](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0846-hand-of-straights) |
+| [0954-array-of-doubled-pairs](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0954-array-of-doubled-pairs) |
 | [1048-longest-string-chain](https://github.com/irfankhan-nitr/leetcode.org/tree/master/1048-longest-string-chain) |
 | [1331-rank-transform-of-an-array](https://github.com/irfankhan-nitr/leetcode.org/tree/master/1331-rank-transform-of-an-array) |
 | [1547-minimum-cost-to-cut-a-stick](https://github.com/irfankhan-nitr/leetcode.org/tree/master/1547-minimum-cost-to-cut-a-stick) |
@@ -503,6 +506,7 @@
 | [0846-hand-of-straights](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0846-hand-of-straights) |
 | [0860-lemonade-change](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0860-lemonade-change) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0921-minimum-add-to-make-parentheses-valid) |
+| [0954-array-of-doubled-pairs](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0954-array-of-doubled-pairs) |
 | [1642-furthest-building-you-can-reach](https://github.com/irfankhan-nitr/leetcode.org/tree/master/1642-furthest-building-you-can-reach) |
 | [2406-divide-intervals-into-minimum-number-of-groups](https://github.com/irfankhan-nitr/leetcode.org/tree/master/2406-divide-intervals-into-minimum-number-of-groups) |
 ## Knapsack Problem
