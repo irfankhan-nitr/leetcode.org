@@ -32,6 +32,7 @@
 | [0188-best-time-to-buy-and-sell-stock-iv](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0188-best-time-to-buy-and-sell-stock-iv) |
 | [0198-house-robber](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0198-house-robber) |
 | [0200-number-of-islands](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0200-number-of-islands) |
+| [0204-count-primes](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0204-count-primes) |
 | [0213-house-robber-ii](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0213-house-robber-ii) |
 | [0215-kth-largest-element-in-an-array](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0215-kth-largest-element-in-an-array) |
 | [0268-missing-number](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0268-missing-number) |
@@ -96,6 +97,7 @@
 | [0066-plus-one](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0066-plus-one) |
 | [0070-climbing-stairs](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0070-climbing-stairs) |
 | [0171-excel-sheet-column-number](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0171-excel-sheet-column-number) |
+| [0204-count-primes](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0204-count-primes) |
 | [0263-ugly-number](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0263-ugly-number) |
 | [0268-missing-number](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0268-missing-number) |
 | [0326-power-of-three](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0326-power-of-three) |
@@ -696,4 +698,24 @@
 |  |
 | ------- |
 | [1696-jump-game-vi](https://github.com/irfankhan-nitr/leetcode.org/tree/master/1696-jump-game-vi) |
+## Enumeration
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0204-count-primes) |
+## Number Theory
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0204-count-primes) |
+## Primality Test
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0204-count-primes) |
+## Sieve Theory
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0204-count-primes) |
+## Prime Number Sieve
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0204-count-primes) |
 <!---LeetCode Topics End-->
