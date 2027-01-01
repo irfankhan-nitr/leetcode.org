@@ -73,6 +73,7 @@
 | [1043-partition-array-for-maximum-sum](https://github.com/irfankhan-nitr/leetcode.org/tree/master/1043-partition-array-for-maximum-sum) |
 | [1048-longest-string-chain](https://github.com/irfankhan-nitr/leetcode.org/tree/master/1048-longest-string-chain) |
 | [1049-last-stone-weight-ii](https://github.com/irfankhan-nitr/leetcode.org/tree/master/1049-last-stone-weight-ii) |
+| [1094-car-pooling](https://github.com/irfankhan-nitr/leetcode.org/tree/master/1094-car-pooling) |
 | [1248-count-number-of-nice-subarrays](https://github.com/irfankhan-nitr/leetcode.org/tree/master/1248-count-number-of-nice-subarrays) |
 | [1277-count-square-submatrices-with-all-ones](https://github.com/irfankhan-nitr/leetcode.org/tree/master/1277-count-square-submatrices-with-all-ones) |
 | [1283-find-the-smallest-divisor-given-a-threshold](https://github.com/irfankhan-nitr/leetcode.org/tree/master/1283-find-the-smallest-divisor-given-a-threshold) |
@@ -273,6 +274,7 @@
 | [0621-task-scheduler](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0621-task-scheduler) |
 | [0703-kth-largest-element-in-a-stream](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0703-kth-largest-element-in-a-stream) |
 | [0743-network-delay-time](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0743-network-delay-time) |
+| [1094-car-pooling](https://github.com/irfankhan-nitr/leetcode.org/tree/master/1094-car-pooling) |
 | [1642-furthest-building-you-can-reach](https://github.com/irfankhan-nitr/leetcode.org/tree/master/1642-furthest-building-you-can-reach) |
 | [1696-jump-game-vi](https://github.com/irfankhan-nitr/leetcode.org/tree/master/1696-jump-game-vi) |
 | [2406-divide-intervals-into-minimum-number-of-groups](https://github.com/irfankhan-nitr/leetcode.org/tree/master/2406-divide-intervals-into-minimum-number-of-groups) |
@@ -473,6 +475,7 @@
 | [0881-boats-to-save-people](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0881-boats-to-save-people) |
 | [0954-array-of-doubled-pairs](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0954-array-of-doubled-pairs) |
 | [1048-longest-string-chain](https://github.com/irfankhan-nitr/leetcode.org/tree/master/1048-longest-string-chain) |
+| [1094-car-pooling](https://github.com/irfankhan-nitr/leetcode.org/tree/master/1094-car-pooling) |
 | [1331-rank-transform-of-an-array](https://github.com/irfankhan-nitr/leetcode.org/tree/master/1331-rank-transform-of-an-array) |
 | [1547-minimum-cost-to-cut-a-stick](https://github.com/irfankhan-nitr/leetcode.org/tree/master/1547-minimum-cost-to-cut-a-stick) |
 | [1552-magnetic-force-between-two-balls](https://github.com/irfankhan-nitr/leetcode.org/tree/master/1552-magnetic-force-between-two-balls) |
@@ -587,6 +590,7 @@
 |  |
 | ------- |
 | [0735-asteroid-collision](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0735-asteroid-collision) |
+| [1094-car-pooling](https://github.com/irfankhan-nitr/leetcode.org/tree/master/1094-car-pooling) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/irfankhan-nitr/leetcode.org/tree/master/2149-rearrange-array-elements-by-sign) |
 | [3894-traffic-signal-color](https://github.com/irfankhan-nitr/leetcode.org/tree/master/3894-traffic-signal-color) |
 ## Quicksort
@@ -623,6 +627,7 @@
 | [0560-subarray-sum-equals-k](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0560-subarray-sum-equals-k) |
 | [0930-binary-subarrays-with-sum](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0930-binary-subarrays-with-sum) |
 | [0974-subarray-sums-divisible-by-k](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0974-subarray-sums-divisible-by-k) |
+| [1094-car-pooling](https://github.com/irfankhan-nitr/leetcode.org/tree/master/1094-car-pooling) |
 | [1248-count-number-of-nice-subarrays](https://github.com/irfankhan-nitr/leetcode.org/tree/master/1248-count-number-of-nice-subarrays) |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/irfankhan-nitr/leetcode.org/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
 | [2381-shifting-letters-ii](https://github.com/irfankhan-nitr/leetcode.org/tree/master/2381-shifting-letters-ii) |
