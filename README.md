@@ -83,6 +83,7 @@
 | [1696-jump-game-vi](https://github.com/irfankhan-nitr/leetcode.org/tree/master/1696-jump-game-vi) |
 | [1707-maximum-xor-with-an-element-from-array](https://github.com/irfankhan-nitr/leetcode.org/tree/master/1707-maximum-xor-with-an-element-from-array) |
 | [1911-maximum-alternating-subsequence-sum](https://github.com/irfankhan-nitr/leetcode.org/tree/master/1911-maximum-alternating-subsequence-sum) |
+| [1979-find-greatest-common-divisor-of-array](https://github.com/irfankhan-nitr/leetcode.org/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [2104-sum-of-subarray-ranges](https://github.com/irfankhan-nitr/leetcode.org/tree/master/2104-sum-of-subarray-ranges) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/irfankhan-nitr/leetcode.org/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2226-maximum-candies-allocated-to-k-children](https://github.com/irfankhan-nitr/leetcode.org/tree/master/2226-maximum-candies-allocated-to-k-children) |
@@ -103,6 +104,7 @@
 | [0326-power-of-three](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0326-power-of-three) |
 | [0368-largest-divisible-subset](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0368-largest-divisible-subset) |
 | [1248-count-number-of-nice-subarrays](https://github.com/irfankhan-nitr/leetcode.org/tree/master/1248-count-number-of-nice-subarrays) |
+| [1979-find-greatest-common-divisor-of-array](https://github.com/irfankhan-nitr/leetcode.org/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [3894-traffic-signal-color](https://github.com/irfankhan-nitr/leetcode.org/tree/master/3894-traffic-signal-color) |
 ## Depth-First Search
 |  |
@@ -706,6 +708,7 @@
 |  |
 | ------- |
 | [0204-count-primes](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0204-count-primes) |
+| [1979-find-greatest-common-divisor-of-array](https://github.com/irfankhan-nitr/leetcode.org/tree/master/1979-find-greatest-common-divisor-of-array) |
 ## Primality Test
 |  |
 | ------- |
@@ -718,4 +721,12 @@
 |  |
 | ------- |
 | [0204-count-primes](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0204-count-primes) |
+## Euclidean Algorithm
+|  |
+| ------- |
+| [1979-find-greatest-common-divisor-of-array](https://github.com/irfankhan-nitr/leetcode.org/tree/master/1979-find-greatest-common-divisor-of-array) |
+## Greatest Common Divisor
+|  |
+| ------- |
+| [1979-find-greatest-common-divisor-of-array](https://github.com/irfankhan-nitr/leetcode.org/tree/master/1979-find-greatest-common-divisor-of-array) |
 <!---LeetCode Topics End-->
