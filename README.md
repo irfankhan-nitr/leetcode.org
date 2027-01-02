@@ -324,6 +324,7 @@
 | [1296-divide-array-in-sets-of-k-consecutive-numbers](https://github.com/irfankhan-nitr/leetcode.org/tree/master/1296-divide-array-in-sets-of-k-consecutive-numbers) |
 | [1331-rank-transform-of-an-array](https://github.com/irfankhan-nitr/leetcode.org/tree/master/1331-rank-transform-of-an-array) |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/irfankhan-nitr/leetcode.org/tree/master/1358-number-of-substrings-containing-all-three-characters) |
+| [1647-minimum-deletions-to-make-character-frequencies-unique](https://github.com/irfankhan-nitr/leetcode.org/tree/master/1647-minimum-deletions-to-make-character-frequencies-unique) |
 ## Biconnected Component
 |  |
 | ------- |
@@ -381,6 +382,7 @@
 | [1143-longest-common-subsequence](https://github.com/irfankhan-nitr/leetcode.org/tree/master/1143-longest-common-subsequence) |
 | [1312-minimum-insertion-steps-to-make-a-string-palindrome](https://github.com/irfankhan-nitr/leetcode.org/tree/master/1312-minimum-insertion-steps-to-make-a-string-palindrome) |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/irfankhan-nitr/leetcode.org/tree/master/1358-number-of-substrings-containing-all-three-characters) |
+| [1647-minimum-deletions-to-make-character-frequencies-unique](https://github.com/irfankhan-nitr/leetcode.org/tree/master/1647-minimum-deletions-to-make-character-frequencies-unique) |
 | [2381-shifting-letters-ii](https://github.com/irfankhan-nitr/leetcode.org/tree/master/2381-shifting-letters-ii) |
 | [2484-count-palindromic-subsequences](https://github.com/irfankhan-nitr/leetcode.org/tree/master/2484-count-palindromic-subsequences) |
 | [3894-traffic-signal-color](https://github.com/irfankhan-nitr/leetcode.org/tree/master/3894-traffic-signal-color) |
@@ -492,6 +494,7 @@
 | [1331-rank-transform-of-an-array](https://github.com/irfankhan-nitr/leetcode.org/tree/master/1331-rank-transform-of-an-array) |
 | [1547-minimum-cost-to-cut-a-stick](https://github.com/irfankhan-nitr/leetcode.org/tree/master/1547-minimum-cost-to-cut-a-stick) |
 | [1552-magnetic-force-between-two-balls](https://github.com/irfankhan-nitr/leetcode.org/tree/master/1552-magnetic-force-between-two-balls) |
+| [1647-minimum-deletions-to-make-character-frequencies-unique](https://github.com/irfankhan-nitr/leetcode.org/tree/master/1647-minimum-deletions-to-make-character-frequencies-unique) |
 | [2406-divide-intervals-into-minimum-number-of-groups](https://github.com/irfankhan-nitr/leetcode.org/tree/master/2406-divide-intervals-into-minimum-number-of-groups) |
 ## Recursion
 |  |
@@ -531,6 +534,7 @@
 | [0954-array-of-doubled-pairs](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0954-array-of-doubled-pairs) |
 | [1296-divide-array-in-sets-of-k-consecutive-numbers](https://github.com/irfankhan-nitr/leetcode.org/tree/master/1296-divide-array-in-sets-of-k-consecutive-numbers) |
 | [1642-furthest-building-you-can-reach](https://github.com/irfankhan-nitr/leetcode.org/tree/master/1642-furthest-building-you-can-reach) |
+| [1647-minimum-deletions-to-make-character-frequencies-unique](https://github.com/irfankhan-nitr/leetcode.org/tree/master/1647-minimum-deletions-to-make-character-frequencies-unique) |
 | [1899-merge-triplets-to-form-target-triplet](https://github.com/irfankhan-nitr/leetcode.org/tree/master/1899-merge-triplets-to-form-target-triplet) |
 | [2406-divide-intervals-into-minimum-number-of-groups](https://github.com/irfankhan-nitr/leetcode.org/tree/master/2406-divide-intervals-into-minimum-number-of-groups) |
 ## Knapsack Problem
