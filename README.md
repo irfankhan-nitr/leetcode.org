@@ -79,6 +79,7 @@
 | [1248-count-number-of-nice-subarrays](https://github.com/irfankhan-nitr/leetcode.org/tree/master/1248-count-number-of-nice-subarrays) |
 | [1277-count-square-submatrices-with-all-ones](https://github.com/irfankhan-nitr/leetcode.org/tree/master/1277-count-square-submatrices-with-all-ones) |
 | [1283-find-the-smallest-divisor-given-a-threshold](https://github.com/irfankhan-nitr/leetcode.org/tree/master/1283-find-the-smallest-divisor-given-a-threshold) |
+| [1296-divide-array-in-sets-of-k-consecutive-numbers](https://github.com/irfankhan-nitr/leetcode.org/tree/master/1296-divide-array-in-sets-of-k-consecutive-numbers) |
 | [1331-rank-transform-of-an-array](https://github.com/irfankhan-nitr/leetcode.org/tree/master/1331-rank-transform-of-an-array) |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/irfankhan-nitr/leetcode.org/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
 | [1482-minimum-number-of-days-to-make-m-bouquets](https://github.com/irfankhan-nitr/leetcode.org/tree/master/1482-minimum-number-of-days-to-make-m-bouquets) |
@@ -318,6 +319,7 @@
 | [0974-subarray-sums-divisible-by-k](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0974-subarray-sums-divisible-by-k) |
 | [1048-longest-string-chain](https://github.com/irfankhan-nitr/leetcode.org/tree/master/1048-longest-string-chain) |
 | [1248-count-number-of-nice-subarrays](https://github.com/irfankhan-nitr/leetcode.org/tree/master/1248-count-number-of-nice-subarrays) |
+| [1296-divide-array-in-sets-of-k-consecutive-numbers](https://github.com/irfankhan-nitr/leetcode.org/tree/master/1296-divide-array-in-sets-of-k-consecutive-numbers) |
 | [1331-rank-transform-of-an-array](https://github.com/irfankhan-nitr/leetcode.org/tree/master/1331-rank-transform-of-an-array) |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/irfankhan-nitr/leetcode.org/tree/master/1358-number-of-substrings-containing-all-three-characters) |
 ## Biconnected Component
@@ -484,6 +486,7 @@
 | [0954-array-of-doubled-pairs](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0954-array-of-doubled-pairs) |
 | [1048-longest-string-chain](https://github.com/irfankhan-nitr/leetcode.org/tree/master/1048-longest-string-chain) |
 | [1094-car-pooling](https://github.com/irfankhan-nitr/leetcode.org/tree/master/1094-car-pooling) |
+| [1296-divide-array-in-sets-of-k-consecutive-numbers](https://github.com/irfankhan-nitr/leetcode.org/tree/master/1296-divide-array-in-sets-of-k-consecutive-numbers) |
 | [1331-rank-transform-of-an-array](https://github.com/irfankhan-nitr/leetcode.org/tree/master/1331-rank-transform-of-an-array) |
 | [1547-minimum-cost-to-cut-a-stick](https://github.com/irfankhan-nitr/leetcode.org/tree/master/1547-minimum-cost-to-cut-a-stick) |
 | [1552-magnetic-force-between-two-balls](https://github.com/irfankhan-nitr/leetcode.org/tree/master/1552-magnetic-force-between-two-balls) |
@@ -524,6 +527,7 @@
 | [0881-boats-to-save-people](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0881-boats-to-save-people) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [0954-array-of-doubled-pairs](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0954-array-of-doubled-pairs) |
+| [1296-divide-array-in-sets-of-k-consecutive-numbers](https://github.com/irfankhan-nitr/leetcode.org/tree/master/1296-divide-array-in-sets-of-k-consecutive-numbers) |
 | [1642-furthest-building-you-can-reach](https://github.com/irfankhan-nitr/leetcode.org/tree/master/1642-furthest-building-you-can-reach) |
 | [1899-merge-triplets-to-form-target-triplet](https://github.com/irfankhan-nitr/leetcode.org/tree/master/1899-merge-triplets-to-form-target-triplet) |
 | [2406-divide-intervals-into-minimum-number-of-groups](https://github.com/irfankhan-nitr/leetcode.org/tree/master/2406-divide-intervals-into-minimum-number-of-groups) |
