@@ -87,6 +87,7 @@
 | [1642-furthest-building-you-can-reach](https://github.com/irfankhan-nitr/leetcode.org/tree/master/1642-furthest-building-you-can-reach) |
 | [1696-jump-game-vi](https://github.com/irfankhan-nitr/leetcode.org/tree/master/1696-jump-game-vi) |
 | [1707-maximum-xor-with-an-element-from-array](https://github.com/irfankhan-nitr/leetcode.org/tree/master/1707-maximum-xor-with-an-element-from-array) |
+| [1899-merge-triplets-to-form-target-triplet](https://github.com/irfankhan-nitr/leetcode.org/tree/master/1899-merge-triplets-to-form-target-triplet) |
 | [1911-maximum-alternating-subsequence-sum](https://github.com/irfankhan-nitr/leetcode.org/tree/master/1911-maximum-alternating-subsequence-sum) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/irfankhan-nitr/leetcode.org/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [2104-sum-of-subarray-ranges](https://github.com/irfankhan-nitr/leetcode.org/tree/master/2104-sum-of-subarray-ranges) |
@@ -524,6 +525,7 @@
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [0954-array-of-doubled-pairs](https://github.com/irfankhan-nitr/leetcode.org/tree/master/0954-array-of-doubled-pairs) |
 | [1642-furthest-building-you-can-reach](https://github.com/irfankhan-nitr/leetcode.org/tree/master/1642-furthest-building-you-can-reach) |
+| [1899-merge-triplets-to-form-target-triplet](https://github.com/irfankhan-nitr/leetcode.org/tree/master/1899-merge-triplets-to-form-target-triplet) |
 | [2406-divide-intervals-into-minimum-number-of-groups](https://github.com/irfankhan-nitr/leetcode.org/tree/master/2406-divide-intervals-into-minimum-number-of-groups) |
 ## Knapsack Problem
 |  |
